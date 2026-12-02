@@ -1,0 +1,1 @@
+cd "d:\PROJECTS\" ; if ($?) { g++ "PatientHistoryManagement.cpp" -o "PatientHistoryManagement" } ; if ($?) { & ".\PatientHistoryManagement" }|123456|26|2|2008|EACC94|Meftal Spas|600
